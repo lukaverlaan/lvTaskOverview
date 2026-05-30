@@ -122,3 +122,18 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# App data (stored in ~/.lvtaskoverview/, not in the repo)
+*.json.bak
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# PyQt / Qt
+*.pyc
+*.qmlc
+
+# Virtual environments
+.venv/
+venv/
